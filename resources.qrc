@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/">
+    <file>bg.jpg</file>
+    <file>logo.png</file>
+    <file>cat.png</file>
+    <file>Montserrat-Bold.ttf</file>
+  </qresource>
+</RCC>
